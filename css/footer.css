@@ -101,3 +101,206 @@
   color: var(--text);
   padding: 16px 0;
 }
+
+/* ---------- Customer harassment policy ---------- */
+.footer-policy {
+  max-width: 960px;
+  margin: 0 auto 24px;
+  padding: 0 0 8px;
+}
+
+.footer-policy__card {
+  position: relative;
+  padding: 48px 48px 40px;
+  border-radius: 20px;
+  background:
+    linear-gradient(var(--white), var(--white)) padding-box,
+    linear-gradient(120deg, var(--primary), #ffc2cc, var(--secondary), #ffd9a8, var(--primary)) border-box;
+  background-size: 100% 100%, 300% 300%;
+  border: 1.5px solid transparent;
+  box-shadow: 0 24px 48px -28px rgba(249, 84, 110, 0.45);
+  overflow: hidden;
+  animation: policyBorder 8s ease-in-out infinite;
+}
+
+.footer-policy__card::before {
+  content: '';
+  position: absolute;
+  inset: -40% -10% auto auto;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 107, 129, 0.16), transparent 70%);
+  pointer-events: none;
+  animation: policyGlow 10s ease-in-out infinite alternate;
+}
+
+.footer-policy__head {
+  position: relative;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.footer-policy__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 16px;
+  border-radius: 50%;
+  color: var(--white);
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  box-shadow: 0 0 0 0 rgba(249, 84, 110, 0.45);
+}
+
+.footer-policy__icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.footer-policy__check {
+  stroke-dasharray: 14;
+  stroke-dashoffset: 14;
+}
+
+.footer-policy__eyebrow {
+  margin: 0 0 6px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  color: var(--primary);
+}
+
+.footer-policy__head h2 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--title);
+  text-wrap: balance;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.footer-policy__body {
+  position: relative;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 28px 32px;
+  border-radius: 14px;
+  background-color: var(--bg);
+  border: 1px solid rgba(249, 84, 110, 0.14);
+}
+
+.footer-policy__body::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 24px;
+  bottom: 24px;
+  width: 3px;
+  border-radius: 3px;
+  background: linear-gradient(180deg, var(--primary), #ffa07a);
+  transform-origin: top;
+}
+
+.footer-policy__body p {
+  margin: 0;
+  font-size: 1.4rem;
+  line-height: 2;
+  color: var(--text);
+}
+
+/* scroll reveal (only when JS is active) */
+.js-policy .footer-policy__head,
+.js-policy .footer-policy__body {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.js-policy .footer-policy__body { transition-delay: 0.15s; }
+
+.js-policy .footer-policy__body::before {
+  transform: scaleY(0);
+  transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.5s;
+}
+
+.js-policy.is-visible .footer-policy__body::before {
+  transform: scaleY(1);
+}
+
+.js-policy.is-visible .footer-policy__head,
+.js-policy.is-visible .footer-policy__body {
+  opacity: 1;
+  transform: none;
+}
+
+.js-policy.is-visible .footer-policy__icon {
+  animation: policyPulse 2.4s ease-out 0.4s 2;
+}
+
+.js-policy.is-visible .footer-policy__check,
+.footer-policy:not(.js-policy) .footer-policy__check {
+  animation: policyCheck 0.6s ease 0.5s forwards;
+}
+
+@keyframes policyBorder {
+  0%, 100% { background-position: 0 0, 0% 50%; }
+  50% { background-position: 0 0, 100% 50%; }
+}
+
+@keyframes policyGlow {
+  from { transform: translate(0, 0) scale(1); }
+  to { transform: translate(-60px, 40px) scale(1.2); }
+}
+
+@keyframes policyPulse {
+  0% { box-shadow: 0 0 0 0 rgba(249, 84, 110, 0.45); }
+  100% { box-shadow: 0 0 0 18px rgba(249, 84, 110, 0); }
+}
+
+@keyframes policyCheck {
+  to { stroke-dashoffset: 0; }
+}
+
+@media screen and (max-width: 768px) {
+  .footer-policy__card {
+    padding: 36px 20px 24px;
+    border-radius: 16px;
+  }
+
+  .footer-policy__head h2 {
+    font-size: 1.7rem;
+  }
+
+  .footer-policy__body {
+    padding: 20px 18px 20px 22px;
+  }
+
+  .footer-policy__body p {
+    font-size: 1.3rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-policy__card,
+  .footer-policy__card::before,
+  .js-policy .footer-policy__icon {
+    animation: none;
+  }
+
+  .js-policy .footer-policy__head,
+  .js-policy .footer-policy__body,
+  .js-policy .footer-policy__body::before {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .footer-policy__check {
+    stroke-dashoffset: 0;
+    animation: none !important;
+  }
+}

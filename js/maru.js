@@ -48,3 +48,19 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 });
+
+// Customer harassment policy: reveal on scroll
+(function () {
+  const policy = document.querySelector('.footer-policy');
+  if (!policy || !('IntersectionObserver' in window)) return;
+  policy.classList.add('js-policy');
+  const io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        policy.classList.add('is-visible');
+        io.disconnect();
+      }
+    });
+  }, { threshold: 0.2 });
+  io.observe(policy);
+})();
