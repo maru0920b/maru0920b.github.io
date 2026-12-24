@@ -588,7 +588,7 @@
          section.css: bubble-img / bubble-img-1 / bubble-img-2 の
          fadeIn + float は元のまま維持する。
          influencerイラストの常時左右揺れ（swing）は、見出し脇の
-         influencer5／6 の2枚だけに付ける。
+         influencer5／6 とCTAの influencer4 の3枚に付ける。
          冒頭3枚は画面に入ったときに一度だけ下からふわっと表示し、
          ホバー時に少し浮く程度にとどめる（下の geo-intro-art 参照）。 */
       @keyframes fadeIn {
@@ -600,15 +600,15 @@
         50% { transform: translateY(-20px); }
         100% { transform: translateY(0); }
       }
-      /* 冒頭3枚とCTAの influencer4 は揺らさない */
-      .geo-intro-art img,
-      .geo-cta-person { animation: none; }
-      /* 見出し脇の influencer5／6 だけ元の横揺れ（swing） */
+      /* 冒頭3枚は揺らさない */
+      .geo-intro-art img { animation: none; }
+      /* 見出し脇の influencer5／6 とCTAの influencer4 に元の横揺れ（swing） */
       @keyframes swing {
         0%, 100% { transform: rotate(-3deg); }
         50% { transform: rotate(3deg); }
       }
-      .geo-head-art.geo-swing {
+      .geo-head-art.geo-swing,
+      .geo-cta-person.geo-swing {
         transform-origin: bottom center;
         animation: swing 3s ease-in-out infinite;
       }
@@ -1411,7 +1411,7 @@
       </div>
       <div class="geo-cta-art" aria-hidden="true">
         <img class="geo-cta-bubble bubble-img" src="img/bubble2.svg" alt="" width="190" height="193" loading="lazy" />
-        <img class="geo-cta-person" src="img/influencer4.svg" alt="" width="201" height="323" loading="lazy" />
+        <img class="geo-cta-person geo-swing" src="img/influencer4.svg" alt="" width="201" height="323" loading="lazy" />
       </div>
     </section>
 
