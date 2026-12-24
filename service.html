@@ -1,0 +1,1132 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="light" />
+    <meta
+      name="description"
+      content="株式会社Maru Creative Groupは、AIチャットアプリやゲームアプリ向けSNSクリエイタータイアップを専門とするクリエイターパートナーシップ会社です。アニメ・VTuber・ASMR・エンタメ系クリエイターとの連携を、海外ブランドとの中日英韓マルチリンガル対応でサポートします。"
+    />
+    <meta name="keywords" content="Maru Creative Group, AIチャットアプリ, ゲームアプリ, クリエイタータイアップ, VTuber, キャスティング" />
+    <meta name="author" content="Maru Creative Group" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="canonical" href="https://marucreativegroup.com/service" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="AIチャットアプリ・ゲームアプリ向けクリエイタータイアップ｜Maru Creative Group"
+    />
+    <meta
+      property="og:description"
+      content="AIチャットアプリやゲームアプリ向けSNSクリエイタータイアップを専門とするクリエイターパートナーシップ会社。アニメ・VTuber・ASMR・エンタメ系クリエイターとの連携を、中日英韓マルチリンガルでサポートします。"
+    />
+    <meta property="og:image" content="https://marucreativegroup.com/img/ogp.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://marucreativegroup.com/service" />
+    <meta property="og:site_name" content="Maru Creative Group" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="AIチャットアプリ・ゲームアプリ向けクリエイタータイアップ｜Maru Creative Group"
+    />
+    <meta
+      name="twitter:description"
+      content="AIチャットアプリやゲームアプリ向けSNSクリエイタータイアップを専門とするクリエイターパートナーシップ会社。"
+    />
+    <meta name="twitter:image" content="https://marucreativegroup.com/img/ogp.jpg" />
+    <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>AIチャットアプリ・ゲームアプリ向けクリエイタータイアップ｜Maru Creative Group</title>
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Japanese & Korean & Traditional Chinese -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Sans+KR:wght@100..900&family=Noto+Sans+TC:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- css: components（既存サイトのCSSを流用） -->
+    <link rel="stylesheet" href="css/set.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/sub-visual.css" />
+    <link rel="stylesheet" href="css/container.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/section.css" />
+    <link rel="stylesheet" href="css/modal.css" />
+    <style>
+      /* ============================================================
+         service.html 追加CSS（geo- 接頭辞）
+         既存CSSが読める環境ではそちらが土台になり、ここは
+         サービスページ固有の見た目だけを足す。プレビュー単体でも
+         崩れないよう、土台の最小限もあわせて書いている。
+         ============================================================ */
+      :root {
+        --primary: #f9546e;
+        --secondary: #ff6b81;
+        --black: #000000;
+        --white: #ffffff;
+        --title: #0e1133;
+        --text: #303030;
+        --bg: #fffcfc;
+        --border: #cbcaca;
+        --line: #c2cbdf;
+        --tag: #6c7896;
+        --geo-pink-soft: #fff0f2;
+        --geo-pink-line: #ffd3da;
+      }
+      *,
+      ::before,
+      ::after { box-sizing: border-box; border-style: solid; border-width: 0; }
+      html { font-size: 62.5% !important; scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans TC', -apple-system,
+          BlinkMacSystemFont, 'Helvetica Neue', 'Yu Gothic', YuGothic, Verdana,
+          Meiryo, sans-serif;
+        font-weight: 400;
+        font-size: 1.6rem;
+        line-height: 1.6;
+        color: var(--text);
+        background: var(--bg);
+        overflow-x: hidden;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
+      ul, ol { list-style: none; padding: 0; }
+      a { color: inherit; text-decoration: none; }
+      img { max-width: 100%; border-style: none; }
+      button { font: inherit; background: none; border: none; cursor: pointer; }
+
+      /* ---------- header（既存 header.css 相当） ---------- */
+      .header {
+        width: calc(100% - 24px);
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        z-index: 20;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 68px;
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        border-radius: 4px 4px 0 0;
+      }
+      .header::before, .header::after {
+        content: '';
+        position: absolute;
+        top: 66px;
+        width: 1px;
+        height: 100vh;
+        background: rgba(255, 255, 255, 0.35);
+        pointer-events: none;
+      }
+      .header::before { left: -1px; }
+      .header::after { right: -1px; }
+      .header__left { display: flex; align-items: center; height: 100%; padding-left: 24px; }
+      .header__left .geo-logo { display: flex; align-items: center; min-height: 44px; }
+      .header__left .logo { height: 28px; width: auto; display: block; }
+      .header__right { display: flex; align-items: center; padding-right: 32px; gap: 40px; }
+      .nav__list { display: flex; gap: 8px; }
+      .nav__item a {
+        display: inline-flex; align-items: center; min-height: 44px;
+        padding: 0 12px;
+        color: var(--white); font-size: 1.4rem; font-weight: 600;
+        transition: opacity 0.3s ease;
+      }
+      .nav__item a:hover { opacity: 0.7; }
+      .nav__item a[aria-current='page'] { box-shadow: inset 0 -2px 0 var(--white); }
+      .contact-btn {
+        display: inline-flex; align-items: center; justify-content: center;
+        padding: 0 16px; border-radius: 4px; background: var(--white);
+        color: var(--primary) !important; font-size: 1.4rem; height: 40px;
+        font-weight: 600; transition: background 0.3s ease;
+      }
+      .contact-btn:hover { background: rgba(255, 255, 255, 0.75); }
+      .hamburger-btn {
+        display: none; width: 44px; height: 44px; position: relative; z-index: 101;
+      }
+      .hamburger-btn span {
+        display: block; width: 28px; height: 2px; background: #fff;
+        border-radius: 4px; position: absolute; left: 8px; transition: all 0.3s;
+      }
+      .hamburger-btn span:nth-child(1) { top: 13px; }
+      .hamburger-btn span:nth-child(2) { top: 21px; }
+      .hamburger-btn span:nth-child(3) { top: 29px; }
+      .hamburger-btn.active span { background: #000; height: 3px; }
+      .hamburger-btn.active span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+      .hamburger-btn.active span:nth-child(2) { opacity: 0; }
+      .hamburger-btn.active span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+      .mobile-menu {
+        display: none; position: fixed; inset: 0; width: 100%; height: 100%;
+        background: rgba(255, 255, 255, 0.97); z-index: 100; overflow-y: auto;
+      }
+      .mobile-menu.active { display: block; }
+      .mobile-menu__inner { padding: 96px 20px 40px; }
+      .mobile-menu__item { margin-bottom: 16px; text-align: center; border: 1px solid var(--border); border-radius: 8px; }
+      .mobile-menu__item a {
+        display: flex; align-items: center; justify-content: center; min-height: 52px;
+        font-size: 1.6rem; color: var(--title); font-weight: 600; padding: 10px;
+      }
+      .mobile-menu__item.geo-mobile-contact { border-color: var(--primary); background: var(--primary); }
+      .mobile-menu__item.geo-mobile-contact a { color: var(--white); }
+
+      /* ---------- sub-visual（既存 sub-visual.css 相当＋geo-） ---------- */
+      .sub-visual {
+        background-image: url('img/sub-bg.jpg'), linear-gradient(120deg, #c2185b, var(--primary) 55%, var(--secondary));
+        background-size: cover, cover;
+        background-position: center, center;
+        background-repeat: no-repeat;
+        width: 100%;
+        position: relative;
+        z-index: 1;
+      }
+      .geo-sub-visual { min-height: 560px; display: flex; }
+      .sub-visual-content {
+        position: relative; flex: 1;
+        margin: 80px 72px 0;
+        z-index: 2;
+      }
+      .sub-content-inner {
+        width: 100%; height: 100%;
+        border-left: 1px solid rgba(255, 255, 255, 0.35);
+        border-right: 1px solid rgba(255, 255, 255, 0.35);
+        position: relative;
+        display: flex;
+      }
+      .sub-content-inner__area {
+        width: 100%;
+        display: flex; justify-content: center; align-items: center;
+        flex-direction: column; text-align: center;
+        padding: 56px 32px 72px;
+        position: relative; z-index: 1;
+      }
+      .sns {
+        position: absolute; left: -48px; top: 48%; transform: translateY(-50%);
+        display: flex; flex-direction: column; align-items: center; gap: 10px; z-index: 10;
+      }
+      .sns-text {
+        writing-mode: vertical-rl; font-size: 1.4rem; font-weight: 600;
+        color: var(--white); letter-spacing: 0.1em;
+      }
+      .sns-list { display: flex; flex-direction: column; gap: 4px; }
+      .sns-list-item a {
+        display: flex; align-items: center; justify-content: center;
+        width: 36px; height: 36px;
+      }
+      .sns-list-item img {
+        width: 22px; height: 22px; object-fit: contain;
+        filter: brightness(0) invert(1); transition: opacity 0.3s ease;
+      }
+      .sns-list-item a:hover img { opacity: 0.75; }
+      .geo-hero-eyebrow {
+        color: var(--white); font-size: 1.4rem; font-weight: 700;
+        letter-spacing: 0.35em; text-indent: 0.35em; margin-bottom: 24px;
+      }
+      .geo-hero-title {
+        color: var(--white); font-size: 4.2rem; font-weight: 700;
+        line-height: 1.45; letter-spacing: 0.02em; max-width: 880px;
+        text-shadow: 0 2px 24px rgba(120, 0, 40, 0.35);
+      }
+      .geo-hero-lead {
+        color: rgba(255, 255, 255, 0.95); font-size: 1.6rem; line-height: 1.9;
+        max-width: 720px; margin-top: 28px;
+        text-shadow: 0 1px 14px rgba(120, 0, 40, 0.4);
+      }
+      .geo-hero-cta { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin-top: 40px; }
+      .geo-btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        min-height: 52px; padding: 0 32px; border-radius: 999px;
+        font-size: 1.5rem; font-weight: 700; transition: opacity 0.25s ease, background 0.25s ease;
+      }
+      .geo-btn:hover { opacity: 0.85; }
+      .geo-btn-white { background: var(--white); color: var(--primary) !important; }
+      .geo-btn-outline { border: 1.5px solid rgba(255, 255, 255, 0.9); color: var(--white) !important; }
+      .geo-btn-primary { background: var(--primary); color: var(--white) !important; }
+
+      /* ---------- container / section（既存相当） ---------- */
+      .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+      .container-fluid { width: 100%; margin: 0 auto; }
+      .geo-section { padding: 96px 0 0; }
+      .geo-section-head { text-align: center; margin-bottom: 48px; padding: 0 8px; }
+      .geo-section-head .geo-en {
+        color: var(--primary); font-size: 1.3rem; font-weight: 700;
+        letter-spacing: 0.35em; text-indent: 0.35em; margin-bottom: 12px;
+      }
+      .geo-section-head h2 { font-size: 3.6rem; font-weight: 700; color: var(--title); line-height: 1.4; }
+      .geo-section-head p { margin: 20px auto 0; max-width: 760px; font-size: 1.5rem; line-height: 1.9; }
+
+      /* ---------- 冒頭定義 ---------- */
+      .geo-intro { max-width: 920px; margin: 0 auto; text-align: center; padding-top: 88px; }
+      .geo-intro-definition {
+        font-size: 2.2rem; font-weight: 700; color: var(--title);
+        line-height: 1.8; letter-spacing: 0.01em;
+      }
+      .geo-intro-definition .geo-accent { color: var(--primary); }
+      .geo-intro p.geo-intro-body { margin-top: 28px; font-size: 1.6rem; line-height: 2; text-align: left; }
+      .geo-chips { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 36px; }
+      .geo-chip {
+        display: inline-flex; align-items: center; min-height: 38px; padding: 0 18px;
+        border: 1px solid var(--geo-pink-line); border-radius: 999px;
+        background: var(--geo-pink-soft); color: var(--primary);
+        font-size: 1.4rem; font-weight: 700;
+      }
+      .geo-chip.geo-chip-lang { background: var(--white); color: var(--title); border-color: var(--line); }
+      .geo-north-america {
+        margin: 48px auto 0; max-width: 920px;
+        background: var(--white); border: 1px solid var(--geo-pink-line);
+        border-radius: 20px; padding: 36px 40px; text-align: left;
+        display: flex; gap: 28px; align-items: flex-start;
+        box-shadow: 0 12px 32px rgba(249, 84, 110, 0.08);
+      }
+      .geo-north-america .geo-na-label {
+        flex: 0 0 auto; background: var(--primary); color: var(--white);
+        font-size: 1.3rem; font-weight: 700; border-radius: 999px;
+        padding: 6px 16px; margin-top: 4px; white-space: nowrap;
+      }
+      .geo-north-america h3 { font-size: 1.9rem; color: var(--title); margin-bottom: 10px; }
+      .geo-north-america p { font-size: 1.5rem; line-height: 1.9; }
+
+      /* ---------- 実績数字 ---------- */
+      .geo-stats {
+        display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
+        max-width: 1120px; margin: 0 auto;
+      }
+      .geo-stat {
+        background: var(--white); border: 1px solid var(--geo-pink-line);
+        border-radius: 20px; padding: 36px 20px 30px; text-align: center;
+        box-shadow: 0 12px 32px rgba(249, 84, 110, 0.07);
+      }
+      .geo-stat-number { font-size: 4.4rem; font-weight: 800; color: var(--primary); line-height: 1.15; letter-spacing: 0.01em; }
+      .geo-stat-number small { font-size: 2rem; font-weight: 700; }
+      .geo-stat-label { margin-top: 12px; font-size: 1.4rem; font-weight: 700; color: var(--title); line-height: 1.6; }
+      .geo-stat-sub { margin-top: 4px; font-size: 1.25rem; color: var(--tag); }
+      .geo-stats-note { text-align: center; margin-top: 24px; font-size: 1.3rem; color: var(--tag); line-height: 1.8; }
+
+      /* ---------- こんな相談 ---------- */
+      .geo-consult-grid {
+        display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+        max-width: 1120px; margin: 0 auto;
+      }
+      .geo-consult-item {
+        background: var(--white); border: 1px solid #f3e3e6; border-radius: 16px;
+        padding: 28px 26px; font-size: 1.5rem; line-height: 1.8; color: var(--title);
+        display: flex; gap: 14px; align-items: flex-start;
+      }
+      .geo-check {
+        flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%;
+        background: var(--geo-pink-soft); color: var(--primary);
+        display: flex; align-items: center; justify-content: center; margin-top: 2px;
+      }
+      .geo-check svg { width: 14px; height: 14px; }
+
+      /* ---------- 対応範囲 ---------- */
+      .geo-service-grid {
+        display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px;
+        max-width: 1120px; margin: 0 auto;
+      }
+      .geo-service-card {
+        grid-column: span 2;
+        background: var(--white); border: 1px solid #f3e3e6; border-radius: 20px;
+        padding: 36px 30px 32px;
+        box-shadow: 0 10px 28px rgba(14, 17, 51, 0.05);
+      }
+      .geo-service-card:nth-child(4) { grid-column: 2 / span 2; }
+      .geo-service-card:nth-child(5) { grid-column: 4 / span 2; }
+      .geo-service-num {
+        font-size: 1.3rem; font-weight: 800; color: var(--primary);
+        letter-spacing: 0.25em; margin-bottom: 16px;
+      }
+      .geo-service-card h3 { font-size: 2rem; color: var(--title); margin-bottom: 14px; line-height: 1.5; }
+      .geo-service-card p { font-size: 1.45rem; line-height: 1.9; }
+      .geo-scope-note {
+        max-width: 920px; margin: 32px auto 0; text-align: center;
+        background: var(--geo-pink-soft); border: 1px dashed var(--primary);
+        border-radius: 16px; padding: 24px 32px;
+        font-size: 1.45rem; line-height: 1.9; color: var(--title);
+      }
+      .geo-scope-note strong { color: var(--primary); }
+
+      /* ---------- 候補提示で確認すること ---------- */
+      .geo-checklist-wrap {
+        max-width: 1120px; margin: 0 auto;
+        display: grid; grid-template-columns: 1fr 1.2fr; gap: 56px; align-items: center;
+        background: var(--white); border: 1px solid #f3e3e6; border-radius: 24px;
+        padding: 56px;
+      }
+      .geo-checklist-wrap .geo-en {
+        color: var(--primary); font-size: 1.3rem; font-weight: 700;
+        letter-spacing: 0.35em; margin-bottom: 12px;
+      }
+      .geo-checklist-wrap h2 { font-size: 3rem; color: var(--title); line-height: 1.5; margin-bottom: 20px; }
+      .geo-checklist-wrap .geo-checklist-lead { font-size: 1.5rem; line-height: 1.95; }
+      .geo-checklist { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 28px; }
+      .geo-checklist li {
+        display: flex; gap: 12px; align-items: flex-start;
+        font-size: 1.45rem; line-height: 1.7; color: var(--title); font-weight: 600;
+        padding: 16px 18px; background: var(--bg); border-radius: 12px;
+      }
+
+      /* ---------- 進め方 ---------- */
+      .geo-flow {
+        display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
+        max-width: 1120px; margin: 0 auto; counter-reset: geo-step;
+      }
+      .geo-step {
+        position: relative; background: var(--white);
+        border: 1px solid #f3e3e6; border-radius: 20px; padding: 40px 26px 32px;
+      }
+      .geo-step-num {
+        width: 52px; height: 52px; border-radius: 50%;
+        background: var(--primary); color: var(--white);
+        display: flex; align-items: center; justify-content: center;
+        font-size: 2rem; font-weight: 800; margin-bottom: 22px;
+        box-shadow: 0 8px 20px rgba(249, 84, 110, 0.35);
+      }
+      .geo-step h3 { font-size: 1.8rem; color: var(--title); margin-bottom: 12px; line-height: 1.5; }
+      .geo-step p { font-size: 1.4rem; line-height: 1.9; }
+      .geo-step:not(:last-child)::after {
+        content: ''; position: absolute; top: 64px; right: -17px;
+        width: 14px; height: 14px; z-index: 2;
+        border-top: 3px solid var(--geo-pink-line);
+        border-right: 3px solid var(--geo-pink-line);
+        transform: rotate(45deg);
+      }
+
+      /* ---------- FAQ ---------- */
+      .geo-faq { max-width: 920px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+      .geo-faq details {
+        background: var(--white); border: 1px solid #f3e3e6; border-radius: 16px;
+        overflow: hidden;
+      }
+      .geo-faq summary {
+        display: flex; align-items: center; gap: 16px;
+        min-height: 64px; padding: 18px 24px; cursor: pointer;
+        font-size: 1.6rem; font-weight: 700; color: var(--title); line-height: 1.6;
+        list-style: none;
+      }
+      .geo-faq summary::-webkit-details-marker { display: none; }
+      .geo-faq summary .geo-q {
+        flex: 0 0 auto; width: 34px; height: 34px; border-radius: 50%;
+        background: var(--primary); color: var(--white);
+        display: flex; align-items: center; justify-content: center;
+        font-size: 1.5rem; font-weight: 800;
+      }
+      .geo-faq summary .geo-faq-toggle {
+        margin-left: auto; flex: 0 0 auto; width: 28px; height: 28px;
+        border-radius: 50%; background: var(--geo-pink-soft); position: relative;
+        transition: transform 0.25s ease;
+      }
+      .geo-faq summary .geo-faq-toggle::before,
+      .geo-faq summary .geo-faq-toggle::after {
+        content: ''; position: absolute; background: var(--primary);
+        left: 50%; top: 50%; transform: translate(-50%, -50%);
+      }
+      .geo-faq summary .geo-faq-toggle::before { width: 12px; height: 2px; }
+      .geo-faq summary .geo-faq-toggle::after { width: 2px; height: 12px; }
+      .geo-faq details[open] .geo-faq-toggle { transform: rotate(45deg); }
+      .geo-faq .geo-faq-answer {
+        padding: 0 24px 26px 74px; font-size: 1.5rem; line-height: 1.95;
+      }
+      .geo-faq .geo-faq-answer a { color: var(--primary); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+
+      /* ---------- 会社情報（既存 company-table 相当） ---------- */
+      .geo-company { max-width: 920px; margin: 0 auto; }
+      .company-table {
+        width: 100%; border-collapse: collapse; background: var(--white);
+        border: 1px solid #f3e3e6; border-radius: 16px; overflow: hidden;
+      }
+      .company-table th, .company-table td {
+        padding: 24px; text-align: left; border-bottom: 1px dashed var(--border);
+        font-size: 1.45rem; line-height: 1.7;
+      }
+      .company-table th { width: 200px; font-weight: 700; color: var(--title); background: var(--geo-pink-soft); }
+      .company-table td { color: var(--text); }
+      .company-table td a { color: var(--primary); font-weight: 700; }
+      .company-table tr:last-child th, .company-table tr:last-child td { border-bottom: none; }
+
+      /* ---------- CTA ---------- */
+      .geo-cta { margin-top: 120px; background: var(--secondary); padding: 88px 24px; }
+      .geo-cta-inner { max-width: 920px; margin: 0 auto; text-align: center; color: var(--white); }
+      .geo-cta .geo-en { font-size: 1.3rem; font-weight: 700; letter-spacing: 0.35em; text-indent: 0.35em; margin-bottom: 16px; }
+      .geo-cta h2 { font-size: 3.4rem; font-weight: 700; line-height: 1.5; }
+      .geo-cta p { margin: 24px auto 0; max-width: 680px; font-size: 1.55rem; line-height: 1.95; }
+      .geo-cta-buttons { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin-top: 40px; }
+      .geo-cta-mail { margin-top: 28px; font-size: 1.5rem; font-weight: 700; letter-spacing: 0.03em; }
+      .geo-cta-mail a { text-decoration: underline; text-underline-offset: 4px; padding: 8px 4px; display: inline-block; }
+
+      /* ---------- footer（既存 footer.css 相当） ---------- */
+      .footer { display: flex; flex-direction: column; margin: 0 auto; background: var(--white); }
+      .footer-inner { max-width: 1280px; width: 100%; padding: 60px 16px 0; margin: 0 auto; background: var(--white); }
+      .footer-top { display: flex; flex-direction: column; justify-content: center; align-items: center; padding-bottom: 40px; }
+      .footer-logo { width: 120px; margin: 40px 0 8px; }
+      .footer-logo a { display: flex; align-items: center; justify-content: center; min-height: 44px; }
+      .footer-logo img { width: 100%; }
+      .footer-logo img:hover { opacity: 0.8; }
+      .footer-sns-list { display: flex; justify-content: center; align-items: center; gap: 8px; }
+      .footer-sns-list li a { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; }
+      .footer-sns-list li a img { width: 20px; height: 20px; }
+      .footer-sns-list li a img:hover { opacity: 0.8; }
+      .footer-policy { max-width: 960px; margin: 0 auto 24px; }
+      .footer-policy__card {
+        padding: 44px 48px 36px; border-radius: 20px; background: var(--white);
+        border: 1.5px solid var(--geo-pink-line);
+      }
+      .footer-policy__head { text-align: center; margin-bottom: 20px; }
+      .footer-policy__icon { display: inline-flex; width: 40px; height: 40px; color: var(--primary); }
+      .footer-policy__icon svg { width: 100%; height: 100%; }
+      .footer-policy__eyebrow { color: var(--primary); font-size: 1.2rem; font-weight: 700; letter-spacing: 0.3em; text-indent: 0.3em; margin: 10px 0 8px; }
+      .footer-policy__head h2 { font-size: 2rem; color: var(--title); line-height: 1.6; }
+      .footer-policy__body p { font-size: 1.4rem; line-height: 1.95; }
+      .footer-policy__date { margin-top: 20px; text-align: right; font-size: 1.3rem; color: var(--tag); }
+      .footer-bottom { display: flex; justify-content: center; padding: 24px 0; }
+      .footer-nav-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; }
+      .footer-nav-list li a {
+        display: inline-flex; align-items: center; min-height: 40px; padding: 0 8px;
+        color: var(--text); font-size: 1.35rem; font-weight: 600;
+      }
+      .footer-nav-list li a:hover { opacity: 0.8; }
+      .address {
+        border-top: 1px solid var(--line); background: var(--white);
+        display: flex; justify-content: center; align-items: center;
+        font-size: 1.2rem; font-style: normal; color: var(--text); padding: 16px;
+        text-align: center;
+      }
+
+      /* ---------- modal（既存 modal.css 相当） ---------- */
+      .modal {
+        display: none; position: fixed; z-index: 1000; inset: 0;
+        width: 100%; height: 100%; overflow: auto;
+        background: rgba(255, 107, 129, 0.9);
+      }
+      .modal-content {
+        background: var(--white); margin: 64px auto; padding: 32px 12px 0;
+        border-radius: 8px; width: 99%; max-width: 800px; max-height: 100vh;
+        position: relative;
+      }
+      .close-modal {
+        position: absolute; right: 6px; top: 2px; width: 44px; height: 44px;
+        display: flex; align-items: center; justify-content: center;
+        font-size: 24px; font-weight: bold; color: #000; cursor: pointer; z-index: 1001;
+        background: none; border: none;
+      }
+      .modal-iframe { width: 100%; height: 80vh; border: none; }
+
+      /* ---------- responsive ---------- */
+      @media screen and (max-width: 1024px) {
+        .geo-stats { grid-template-columns: repeat(2, 1fr); }
+        .geo-consult-grid { grid-template-columns: repeat(2, 1fr); }
+        .geo-flow { grid-template-columns: repeat(2, 1fr); }
+        .geo-step:nth-child(2)::after { display: none; }
+        .geo-checklist-wrap { grid-template-columns: 1fr; gap: 36px; padding: 44px; }
+      }
+      @media screen and (max-width: 768px) {
+        .nav, .contact-btn { display: none; }
+        .hamburger-btn { display: block; }
+        .header__right { padding-right: 12px; gap: 0; }
+        .sns { display: none; }
+        .sub-visual-content { margin: 68px 0 0; }
+        .sub-content-inner { border-left: none; border-right: none; }
+        .geo-sub-visual { min-height: 0; }
+        .sub-content-inner__area { padding: 48px 24px 64px; }
+        .geo-hero-title { font-size: 3rem; }
+        .geo-hero-lead { font-size: 1.45rem; }
+        .container { padding: 0 16px; }
+        .geo-section { padding-top: 72px; }
+        .geo-intro { padding-top: 64px; }
+        .geo-intro-definition { font-size: 1.9rem; text-align: left; }
+        .geo-section-head h2 { font-size: 2.8rem; }
+        .geo-north-america { flex-direction: column; gap: 16px; padding: 30px 26px; }
+        .geo-service-grid { grid-template-columns: 1fr; }
+        .geo-service-card, .geo-service-card:nth-child(4), .geo-service-card:nth-child(5) { grid-column: auto; }
+        .geo-checklist-wrap { padding: 36px 26px; }
+        .geo-checklist { grid-template-columns: 1fr; }
+        .geo-checklist-wrap h2 { font-size: 2.5rem; }
+        .geo-faq .geo-faq-answer { padding-left: 24px; }
+        .company-table th { width: 132px; padding: 20px 16px; }
+        .company-table td { padding: 20px 16px; }
+        .geo-cta { margin-top: 88px; padding: 72px 20px; }
+        .geo-cta h2 { font-size: 2.7rem; }
+        .footer-policy__card { padding: 36px 26px 30px; }
+        .modal-content { margin: 24px auto; }
+      }
+      @media screen and (max-width: 560px) {
+        .header { height: 56px; }
+        .header::before, .header::after { top: 54px; }
+        .header__left { padding-left: 14px; }
+        .geo-hero-title { font-size: 2.65rem; }
+        .geo-hero-cta .geo-btn, .geo-cta-buttons .geo-btn { width: 100%; max-width: 360px; }
+        .geo-stats { grid-template-columns: 1fr 1fr; gap: 12px; }
+        .geo-stat { padding: 28px 12px 24px; border-radius: 16px; }
+        .geo-stat-number { font-size: 3.2rem; }
+        .geo-stat-number small { font-size: 1.6rem; }
+        .geo-consult-grid { grid-template-columns: 1fr; }
+        .geo-flow { grid-template-columns: 1fr; }
+        .geo-step::after { display: none; }
+        .geo-faq summary { font-size: 1.5rem; padding: 16px 18px; gap: 12px; }
+        .company-table, .company-table tbody, .company-table tr, .company-table th, .company-table td { display: block; width: 100%; }
+        .company-table tr { border-bottom: 1px dashed var(--border); padding: 18px 0 6px; }
+        .company-table tr:last-child { border-bottom: none; }
+        .company-table th { background: none; padding: 0 20px 4px; }
+        .company-table td { padding: 0 20px 14px; border-bottom: none; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        * { transition: none !important; }
+      }
+    </style>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://marucreativegroup.com/#organization",
+            "name": "株式会社Maru Creative Group",
+            "alternateName": "Maru Creative Group",
+            "url": "https://marucreativegroup.com/",
+            "logo": "https://marucreativegroup.com/img/ogp.jpg",
+            "email": "info@marucreativegroup.com",
+            "description": "AIチャットアプリやゲームアプリ向けSNSクリエイタータイアップを専門とするクリエイターパートナーシップ会社。アニメ・VTuber・ASMR・エンタメ系クリエイターとの連携が中心で、海外ブランドとの中日英韓マルチリンガル対応を行う。",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "東京都",
+              "addressCountry": "JP"
+            },
+            "knowsLanguage": ["zh", "ja", "en", "ko"],
+            "sameAs": [
+              "https://www.tiktok.com/@marumcn0",
+              "https://www.instagram.com/maru.mcn",
+              "https://x.com/maru_mcn"
+            ]
+          },
+          {
+            "@type": "Service",
+            "@id": "https://marucreativegroup.com/service#service",
+            "name": "AIチャットアプリ・ゲームアプリ向けSNSクリエイタータイアップ",
+            "serviceType": "クリエイター連携・キャスティング",
+            "url": "https://marucreativegroup.com/service",
+            "provider": { "@id": "https://marucreativegroup.com/#organization" },
+            "areaServed": [
+              { "@type": "Country", "name": "Japan" },
+              { "@type": "Place", "name": "North America" }
+            ],
+            "availableLanguage": ["zh", "ja", "en", "ko"],
+            "description": "AIチャットアプリやゲームアプリ向けに、アニメ・VTuber・ASMR・エンタメ系クリエイターの選定から条件調整、構成確認、競合排他・二次利用、Spark Ads／パートナーシップ広告コード調整、契約・お支払いまでをサポートするクリエイター連携サービス。日本企業の北米向けクリエイター連携も日本語で条件調整しながら相談できる。広告配信の運用やレポート作成は含まれない。",
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "対応範囲",
+              "itemListElement": [
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "キャスティング" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "構成・企画調整" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "競合排他・二次利用の条件調整" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Spark Ads／パートナーシップ広告コード調整" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "契約・お支払い" } }
+              ]
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://marucreativegroup.com/service#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "どのジャンルが得意ですか？",
+                "acceptedAnswer": { "@type": "Answer", "text": "アニメ・VTuber・ASMR・エンタメ系クリエイターとの連携が中心です。商材によっては、その他のジャンルもご相談いただけます。" }
+              },
+              {
+                "@type": "Question",
+                "name": "海外ブランドでも依頼できますか？",
+                "acceptedAnswer": { "@type": "Answer", "text": "はい。中国語・日本語・英語・韓国語でのやり取りに対応しています。" }
+              },
+              {
+                "@type": "Question",
+                "name": "候補クリエイターだけ先に見ることはできますか？",
+                "acceptedAnswer": { "@type": "Answer", "text": "はい。商材情報と希望形式を共有いただければ、候補と概算の方向性を先にご提示します。" }
+              },
+              {
+                "@type": "Question",
+                "name": "料金はどのように決まりますか？",
+                "acceptedAnswer": { "@type": "Answer", "text": "クリエイター、投稿形式、二次利用・広告利用の範囲、競合排他の条件によって変わります。商材と希望時期を伺い、候補ごとに見積もりをご提示します。" }
+              },
+              {
+                "@type": "Question",
+                "name": "二次利用や広告利用も相談できますか？",
+                "acceptedAnswer": { "@type": "Answer", "text": "はい。利用範囲と期間を事前に確認し、クリエイター側の条件と合わせて調整します。" }
+              },
+              {
+                "@type": "Question",
+                "name": "北米向けのクリエイター連携も相談できますか？",
+                "acceptedAnswer": { "@type": "Answer", "text": "はい。日本企業の北米向け連携についても、日本語で条件調整しながら進められる形でご相談いただけます。商材、対象地域、希望時期を共有いただければ、進め方をご案内します。" }
+              },
+              {
+                "@type": "Question",
+                "name": "広告配信の運用やレポートもお願いできますか？",
+                "acceptedAnswer": { "@type": "Answer", "text": "広告利用コードの取得調整までは対応しますが、広告配信の運用やレポート作成は対応範囲に含まれません。" }
+              },
+              {
+                "@type": "Question",
+                "name": "問い合わせ先はどこですか？",
+                "acceptedAnswer": { "@type": "Answer", "text": "info@marucreativegroup.com までご連絡ください。" }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+
+  <body class="service-page">
+    <!-- header -->
+    <header class="header">
+      <div class="header__left">
+        <a href="/" class="geo-logo" aria-label="Maru Creative Group トップページ">
+          <img
+            src="img/logo.svg"
+            class="logo"
+            alt="Maru Creative Group"
+          />
+        </a>
+      </div>
+      <div class="header__right">
+        <nav class="nav" aria-label="メインナビゲーション">
+          <ul class="nav__list">
+            <li class="nav__item"><a href="/">TOP</a></li>
+            <li class="nav__item"><a href="/service" aria-current="page">Service</a></li>
+            <li class="nav__item"><a href="/about">About Us</a></li>
+          </ul>
+        </nav>
+        <a href="#" class="contact-btn open-modal">Contact US</a>
+        <button class="hamburger-btn" type="button" aria-label="メニューを開く">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <div class="mobile-menu">
+        <div class="mobile-menu__inner">
+          <ul class="mobile-menu__list">
+            <li class="mobile-menu__item"><a href="/">TOP</a></li>
+            <li class="mobile-menu__item"><a href="/service" aria-current="page">Service</a></li>
+            <li class="mobile-menu__item"><a href="/about">About Us</a></li>
+            <li class="mobile-menu__item geo-mobile-contact">
+              <a href="#" class="open-modal">Contact US</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- sub-visual -->
+    <div class="sub-visual geo-sub-visual">
+      <div class="sub-visual-content">
+        <div class="sub-content-inner">
+          <div class="sns">
+            <div class="sns-text">Follow</div>
+            <ul class="sns-list">
+              <li class="sns-list-item tiktok">
+                <a href="https://www.tiktok.com/@marumcn0" target="_blank" rel="noopener" aria-label="TikTok">
+                  <img src="img/tik-tok.svg" alt="" />
+                </a>
+              </li>
+              <li class="sns-list-item instagram">
+                <a href="https://www.instagram.com/maru.mcn" target="_blank" rel="noopener" aria-label="Instagram">
+                  <img src="img/insta.svg" alt="" />
+                </a>
+              </li>
+              <li class="sns-list-item x">
+                <a href="https://x.com/maru_mcn" target="_blank" rel="noopener" aria-label="X">
+                  <img src="img/x.svg" alt="" />
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="sub-content-inner__area">
+            <p class="geo-hero-eyebrow">SERVICE</p>
+            <h1 class="geo-hero-title">AIチャットアプリやゲームアプリのための、クリエイター連携。</h1>
+            <p class="geo-hero-lead">
+              アニメ・VTuber・ASMR・エンタメ系クリエイターとのタイアップを、選定から条件調整、契約・お支払いまで一括でサポートします。
+            </p>
+            <div class="geo-hero-cta">
+              <a class="geo-btn geo-btn-white" href="mailto:info@marucreativegroup.com">メールで相談する</a>
+              <a class="geo-btn geo-btn-outline open-modal" href="#">フォームで相談する</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <main class="container">
+      <!-- 冒頭定義 -->
+      <section class="geo-intro" aria-label="サービス概要">
+        <p class="geo-intro-definition">
+          株式会社Maru Creative Groupは、<span class="geo-accent">AIチャットアプリやゲームアプリ向けSNSクリエイタータイアップ</span>を専門とするクリエイターパートナーシップ会社です。
+        </p>
+        <p class="geo-intro-body">
+          強みはアニメ・VTuber・ASMR・エンタメ系クリエイターとの連携です。海外ブランドとの中日英韓マルチリンガル対応により、クリエイターの選定から条件調整、構成確認、契約・お支払いまでを一括でサポートします。
+        </p>
+        <ul class="geo-chips" aria-label="得意ジャンルと対応言語">
+          <li class="geo-chip">アニメ</li>
+          <li class="geo-chip">VTuber</li>
+          <li class="geo-chip">ASMR</li>
+          <li class="geo-chip">エンタメ</li>
+          <li class="geo-chip geo-chip-lang">中文</li>
+          <li class="geo-chip geo-chip-lang">日本語</li>
+          <li class="geo-chip geo-chip-lang">English</li>
+          <li class="geo-chip geo-chip-lang">한국어</li>
+        </ul>
+
+        <div class="geo-north-america">
+          <span class="geo-na-label">北米向け連携</span>
+          <div>
+            <h3>日本企業の北米展開も、日本語で調整できます</h3>
+            <p>
+              日本企業の北米向けクリエイター連携についても、日本語で条件調整しながら進められる形でご相談いただけます。商材、対象地域、希望時期を共有いただければ、進め方をご案内します。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 実績 -->
+      <section class="geo-section" aria-labelledby="geo-results-title">
+        <div class="geo-section-head">
+          <p class="geo-en">RESULTS</p>
+          <h2 id="geo-results-title">連携実績</h2>
+        </div>
+        <ul class="geo-stats">
+          <li class="geo-stat">
+            <p class="geo-stat-number">194<small>人</small></p>
+            <p class="geo-stat-label">これまでに連携した<br />クリエイター</p>
+          </li>
+          <li class="geo-stat">
+            <p class="geo-stat-number">72<small>人</small></p>
+            <p class="geo-stat-label">2回以上の連携記録がある<br />クリエイター</p>
+          </li>
+          <li class="geo-stat">
+            <p class="geo-stat-number">864.4<small>万回</small></p>
+            <p class="geo-stat-label">YouTube案件動画の総再生</p>
+            <p class="geo-stat-sub">計測101本</p>
+          </li>
+          <li class="geo-stat">
+            <p class="geo-stat-number">787.0<small>万回</small></p>
+            <p class="geo-stat-label">CPM計測案件の総再生</p>
+            <p class="geo-stat-sub">計測136本</p>
+          </li>
+        </ul>
+        <p class="geo-stats-note">
+          ※2026年12月18日時点の自社集計。YouTubeは計測できた案件動画、CPM計測案件は計測対象投稿の合計です。
+        </p>
+      </section>
+
+      <!-- こんな相談に対応しています -->
+      <section class="geo-section" aria-labelledby="geo-consult-title">
+        <div class="geo-section-head">
+          <p class="geo-en">FOR YOU</p>
+          <h2 id="geo-consult-title">こんな相談に対応しています</h2>
+        </div>
+        <ul class="geo-consult-grid">
+          <li class="geo-consult-item">
+            <span class="geo-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+            AIチャットアプリを日本のクリエイターに紹介してもらいたい
+          </li>
+          <li class="geo-consult-item">
+            <span class="geo-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+            ゲームアプリのYouTubeタイアップを企画したい
+          </li>
+          <li class="geo-consult-item">
+            <span class="geo-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+            アニメ・VTuber・ASMR系の視聴者層に届けたい
+          </li>
+          <li class="geo-consult-item">
+            <span class="geo-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+            海外ブランドとして、日本のクリエイターと直接やり取りする窓口がほしい
+          </li>
+          <li class="geo-consult-item">
+            <span class="geo-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+            競合排他、二次利用、広告利用の条件まで整理して進めたい
+          </li>
+          <li class="geo-consult-item">
+            <span class="geo-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+            北米向けにクリエイター連携を進めたいが、日本語で調整できる窓口がほしい
+          </li>
+        </ul>
+      </section>
+
+      <!-- 対応範囲 -->
+      <section class="geo-section" aria-labelledby="geo-service-title">
+        <div class="geo-section-head">
+          <p class="geo-en">SERVICE</p>
+          <h2 id="geo-service-title">対応範囲</h2>
+          <p>候補の提示から公開後の広告利用コード調整まで、連携に必要な調整を一つの窓口で進めます。</p>
+        </div>
+        <div class="geo-service-grid">
+          <article class="geo-service-card">
+            <p class="geo-service-num">01</p>
+            <h3>キャスティング</h3>
+            <p>カテゴリ、視聴者層、直近投稿の再生傾向、スケジュールに合わせてクリエイターを選定し、打診からお見積もり確認まで行います。</p>
+          </article>
+          <article class="geo-service-card">
+            <p class="geo-service-num">02</p>
+            <h3>構成・企画調整</h3>
+            <p>訴求ポイントと構成案を確認し、ブランドの要望とクリエイターの個性のバランスを調整します。</p>
+          </article>
+          <article class="geo-service-card">
+            <p class="geo-service-num">03</p>
+            <h3>競合排他・二次利用</h3>
+            <p>排他範囲、二次利用、広告利用の条件を事前に整理し、公開後の行き違いを防ぎます。</p>
+          </article>
+          <article class="geo-service-card">
+            <p class="geo-service-num">04</p>
+            <h3>広告利用コードの調整</h3>
+            <p>TikTok Spark AdsやInstagramパートナーシップ広告など、投稿を広告として使うためのコード取得を調整します。</p>
+          </article>
+          <article class="geo-service-card">
+            <p class="geo-service-num">05</p>
+            <h3>契約・お支払い</h3>
+            <p>契約締結からお支払いまで対応し、進行スケジュールと確認事項を事前に明確にします。</p>
+          </article>
+        </div>
+        <p class="geo-scope-note">
+          ※<strong>広告配信の運用やレポート作成は、対応範囲に含まれません。</strong><br />
+          Spark Ads／パートナーシップ広告コードの取得調整までは対応します。
+        </p>
+      </section>
+
+      <!-- 候補提示で確認すること -->
+      <section class="geo-section" aria-labelledby="geo-checklist-title">
+        <div class="geo-checklist-wrap">
+          <div>
+            <p class="geo-en">SELECTION</p>
+            <h2 id="geo-checklist-title">候補提示で<br />確認すること</h2>
+            <p class="geo-checklist-lead">
+              フォロワー数だけで候補は決めません。直近の再生傾向と視聴者層、過去のタイアップ形式、排他や二次利用の条件まで確認したうえで、商材に合う候補をご提示します。
+            </p>
+          </div>
+          <ul class="geo-checklist">
+            <li><span class="geo-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>フォロワー数だけでなく、直近投稿の再生傾向</li>
+            <li><span class="geo-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>視聴者層と商材の相性</li>
+            <li><span class="geo-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>過去のタイアップ形式</li>
+            <li><span class="geo-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>競合商材との排他条件</li>
+            <li><span class="geo-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>投稿時期と制作スケジュール</li>
+            <li><span class="geo-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>二次利用・広告利用の可否</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 進め方 -->
+      <section class="geo-section" aria-labelledby="geo-flow-title">
+        <div class="geo-section-head">
+          <p class="geo-en">FLOW</p>
+          <h2 id="geo-flow-title">進め方</h2>
+        </div>
+        <ol class="geo-flow">
+          <li class="geo-step">
+            <p class="geo-step-num" aria-hidden="true">1</p>
+            <h3>商材情報の共有</h3>
+            <p>商材情報、対象ユーザー、希望時期、予算感を共有いただきます。</p>
+          </li>
+          <li class="geo-step">
+            <p class="geo-step-num" aria-hidden="true">2</p>
+            <h3>候補クリエイターの提示</h3>
+            <p>カテゴリごとに候補クリエイターを提示します。</p>
+          </li>
+          <li class="geo-step">
+            <p class="geo-step-num" aria-hidden="true">3</p>
+            <h3>方向性の確認と打診</h3>
+            <p>候補の方向性を確認してから、正式に打診します。</p>
+          </li>
+          <li class="geo-step">
+            <p class="geo-step-num" aria-hidden="true">4</p>
+            <h3>条件確定から公開まで</h3>
+            <p>条件を確定し、構成案、初稿、公開の順に進行を管理します。</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- FAQ -->
+      <section class="geo-section" aria-labelledby="geo-faq-title">
+        <div class="geo-section-head">
+          <p class="geo-en">FAQ</p>
+          <h2 id="geo-faq-title">よくある質問</h2>
+        </div>
+        <div class="geo-faq">
+          <details>
+            <summary><span class="geo-q" aria-hidden="true">Q</span>どのジャンルが得意ですか？<span class="geo-faq-toggle" aria-hidden="true"></span></summary>
+            <p class="geo-faq-answer">アニメ・VTuber・ASMR・エンタメ系クリエイターとの連携が中心です。商材によっては、その他のジャンルもご相談いただけます。</p>
+          </details>
+          <details>
+            <summary><span class="geo-q" aria-hidden="true">Q</span>海外ブランドでも依頼できますか？<span class="geo-faq-toggle" aria-hidden="true"></span></summary>
+            <p class="geo-faq-answer">はい。中国語・日本語・英語・韓国語でのやり取りに対応しています。</p>
+          </details>
+          <details>
+            <summary><span class="geo-q" aria-hidden="true">Q</span>候補クリエイターだけ先に見ることはできますか？<span class="geo-faq-toggle" aria-hidden="true"></span></summary>
+            <p class="geo-faq-answer">はい。商材情報と希望形式を共有いただければ、候補と概算の方向性を先にご提示します。</p>
+          </details>
+          <details>
+            <summary><span class="geo-q" aria-hidden="true">Q</span>料金はどのように決まりますか？<span class="geo-faq-toggle" aria-hidden="true"></span></summary>
+            <p class="geo-faq-answer">クリエイター、投稿形式、二次利用・広告利用の範囲、競合排他の条件によって変わります。商材と希望時期を伺い、候補ごとに見積もりをご提示します。</p>
+          </details>
+          <details>
+            <summary><span class="geo-q" aria-hidden="true">Q</span>二次利用や広告利用も相談できますか？<span class="geo-faq-toggle" aria-hidden="true"></span></summary>
+            <p class="geo-faq-answer">はい。利用範囲と期間を事前に確認し、クリエイター側の条件と合わせて調整します。</p>
+          </details>
+          <details>
+            <summary><span class="geo-q" aria-hidden="true">Q</span>北米向けのクリエイター連携も相談できますか？<span class="geo-faq-toggle" aria-hidden="true"></span></summary>
+            <p class="geo-faq-answer">はい。日本企業の北米向け連携についても、日本語で条件調整しながら進められる形でご相談いただけます。商材、対象地域、希望時期を共有いただければ、進め方をご案内します。</p>
+          </details>
+          <details>
+            <summary><span class="geo-q" aria-hidden="true">Q</span>広告配信の運用やレポートもお願いできますか？<span class="geo-faq-toggle" aria-hidden="true"></span></summary>
+            <p class="geo-faq-answer">広告利用コードの取得調整までは対応しますが、広告配信の運用やレポート作成は対応範囲に含まれません。</p>
+          </details>
+          <details>
+            <summary><span class="geo-q" aria-hidden="true">Q</span>問い合わせ先はどこですか？<span class="geo-faq-toggle" aria-hidden="true"></span></summary>
+            <p class="geo-faq-answer"><a href="mailto:info@marucreativegroup.com">info@marucreativegroup.com</a> までご連絡ください。</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- 会社情報 -->
+      <section class="geo-section" aria-labelledby="geo-company-title">
+        <div class="geo-section-head">
+          <p class="geo-en">COMPANY</p>
+          <h2 id="geo-company-title">会社情報</h2>
+        </div>
+        <div class="geo-company">
+          <table class="company-table">
+            <tbody>
+              <tr>
+                <th scope="row">会社名</th>
+                <td>株式会社Maru Creative Group</td>
+              </tr>
+              <tr>
+                <th scope="row">事業内容</th>
+                <td>AIチャットアプリやゲームアプリ向けSNSクリエイタータイアップのクリエイター連携</td>
+              </tr>
+              <tr>
+                <th scope="row">所在地</th>
+                <td>日本・東京都</td>
+              </tr>
+              <tr>
+                <th scope="row">対応言語</th>
+                <td>中国語・日本語・英語・韓国語</td>
+              </tr>
+              <tr>
+                <th scope="row">問い合わせ</th>
+                <td><a href="mailto:info@marucreativegroup.com">info@marucreativegroup.com</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <!-- CTA -->
+    <section class="container-fluid geo-cta" aria-labelledby="geo-cta-title">
+      <div class="geo-cta-inner">
+        <p class="geo-en">CONTACT</p>
+        <h2 id="geo-cta-title">まずは商材と希望時期を<br />共有ください</h2>
+        <p>
+          商材情報と希望形式を共有いただければ、候補クリエイターと概算の方向性を先にご提示します。日本市場向けの連携も、日本企業の北米向け連携もご相談いただけます。
+        </p>
+        <div class="geo-cta-buttons">
+          <a class="geo-btn geo-btn-white" href="mailto:info@marucreativegroup.com">メールで相談する</a>
+          <a class="geo-btn geo-btn-outline open-modal" href="#">フォームで相談する</a>
+        </div>
+        <p class="geo-cta-mail"><a href="mailto:info@marucreativegroup.com">info@marucreativegroup.com</a></p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-logo">
+            <a href="/" aria-label="Maru Creative Group トップページ">
+              <img
+                src="img/logo-black.svg"
+                alt="Maru Creative Group"
+              />
+            </a>
+          </div>
+          <div class="footer-sns">
+            <ul class="footer-sns-list">
+              <li>
+                <a href="https://www.tiktok.com/@marumcn0" target="_blank" rel="noopener" aria-label="TikTok">
+                  <img src="img/tik-tok-black.svg" alt="" />
+                </a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/maru.mcn" target="_blank" rel="noopener" aria-label="Instagram">
+                  <img src="img/insta-black.svg" alt="" />
+                </a>
+              </li>
+              <li>
+                <a href="https://x.com/maru_mcn" target="_blank" rel="noopener" aria-label="X">
+                  <img src="img/x-black.svg" alt="" />
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <section class="footer-policy" aria-labelledby="customer-harassment-policy">
+          <div class="footer-policy__card">
+            <div class="footer-policy__head">
+              <span class="footer-policy__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z" />
+                  <path d="m8.8 12.2 2.2 2.2 4.4-4.6" />
+                </svg>
+              </span>
+              <p class="footer-policy__eyebrow">POLICY</p>
+              <h2 id="customer-harassment-policy">カスタマーハラスメントに対する基本方針</h2>
+            </div>
+            <div class="footer-policy__body">
+              <p>
+                当社は、顧客等からの誠実なご意見・要望に対しては真摯に対応し、サービスの向上に努めます。
+                しかしながら、就業者の尊厳を傷つけ、安全な就業環境を脅かすカスハラ行為に対しては一切屈することなく、毅然とした態度で組織的に対応します。悪質な事案については、警察への通報や弁護士等の専門家と連携した法的措置を含め、厳正に対処します。
+                また、本基本方針を社内および社外に広く周知します。
+              </p>
+              <p class="footer-policy__date">株式会社Maru Creative Group<br />制定日：令和８年１１月４日<br />周知日：令和８年１１月１１日</p>
+            </div>
+          </div>
+        </section>
+        <div class="footer-bottom">
+          <nav class="footer-nav" aria-label="フッターナビゲーション">
+            <ul class="footer-nav-list">
+              <li><a href="/">トップ</a></li>
+              <li><a href="/service">サービス</a></li>
+              <li><a href="/about">会社概要</a></li>
+              <li><a href="#" class="open-modal">お問い合わせ</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </footer>
+    <address class="address">
+      <p><small>Copyright ©Maru Creative Group. All rights Reserved.</small></p>
+    </address>
+
+    <!-- Form Modal -->
+    <div id="contactModal" class="modal" role="dialog" aria-modal="true" aria-label="お問い合わせフォーム">
+      <div class="modal-content">
+        <button class="close-modal" type="button" aria-label="閉じる">&times;</button>
+        <iframe
+          id="modalForm"
+          title="お問い合わせフォーム"
+          src="https://docs.google.com/forms/d/e/1FAIpQLSciL6bKRL6jLpVZzy_W9k1JXTXtaWkNy5AvW_AHZnHCDu8HUQ/viewform?embedded=true"
+          class="modal-iframe"
+          loading="lazy"
+        >
+          ロード中...
+        </iframe>
+      </div>
+    </div>
+
+    <script src="js/maru.js"></script>
+  </body>
+</html>
