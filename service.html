@@ -340,9 +340,8 @@
       .geo-service-card:nth-child(4) { grid-column: 2 / span 2; }
       .geo-service-card:nth-child(5) { grid-column: 4 / span 2; }
       .geo-service-num {
-        font-size: 1.3rem; font-weight: 800; color: var(--white);
+        font-size: 1.3rem; font-weight: 800; color: var(--primary);
         letter-spacing: 0.25em; margin-bottom: 16px;
-        text-shadow: 0 1px 3px rgba(249, 84, 110, 0.45);
       }
       .geo-service-card h3 { font-size: 2rem; color: var(--title); margin-bottom: 14px; line-height: 1.5; }
       .geo-service-card p { font-size: 1.45rem; line-height: 1.9; }
@@ -588,7 +587,8 @@
          top-visual.css: content-inner__bubble1/2/3 の fadeIn + float
          section.css: bubble-img / bubble-img-1 / bubble-img-2 の
          fadeIn + float は元のまま維持する。
-         influencerイラストの常時左右揺れ（swing）は付けない。
+         influencerイラストの常時左右揺れ（swing）は、見出し脇の
+         influencer5／6 の2枚だけに付ける。
          冒頭3枚は画面に入ったときに一度だけ下からふわっと表示し、
          ホバー時に少し浮く程度にとどめる（下の geo-intro-art 参照）。 */
       @keyframes fadeIn {
@@ -600,10 +600,18 @@
         50% { transform: translateY(-20px); }
         100% { transform: translateY(0); }
       }
-      /* 既存CSS側に swing が残っていても influencer イラストは揺らさない */
+      /* 冒頭3枚とCTAの influencer4 は揺らさない */
       .geo-intro-art img,
-      .geo-head-art,
       .geo-cta-person { animation: none; }
+      /* 見出し脇の influencer5／6 だけ元の横揺れ（swing） */
+      @keyframes swing {
+        0%, 100% { transform: rotate(-3deg); }
+        50% { transform: rotate(3deg); }
+      }
+      .geo-head-art.geo-swing {
+        transform-origin: bottom center;
+        animation: swing 3s ease-in-out infinite;
+      }
       .bubble-img {
         width: 120px; height: 120px; object-fit: cover;
         animation: fadeIn 0.3s ease-out forwards, float 5s ease-in-out infinite;
@@ -1146,7 +1154,7 @@
       <!-- 実績 -->
       <section class="geo-section" aria-labelledby="geo-results-title">
         <div class="geo-section-head">
-          <img class="geo-head-art geo-head-art-left" src="img/influencer5.svg" alt="" width="201" height="309" loading="lazy" aria-hidden="true" />
+          <img class="geo-head-art geo-head-art-left geo-swing" src="img/influencer5.svg" alt="" width="201" height="309" loading="lazy" aria-hidden="true" />
           <p class="geo-en">RESULTS</p>
           <h2 id="geo-results-title">連携実績</h2>
           <img class="geo-head-bubble bubble-img geo-head-bubble-right" src="img/bubble1.svg" alt="" width="183" height="193" loading="lazy" aria-hidden="true" />
@@ -1284,7 +1292,7 @@
           <img class="geo-head-bubble bubble-img geo-head-bubble-left" src="img/bubble1.svg" alt="" width="183" height="193" loading="lazy" aria-hidden="true" />
           <p class="geo-en">FLOW</p>
           <h2 id="geo-flow-title">進め方</h2>
-          <img class="geo-head-art geo-head-art-right" src="img/influencer6.svg" alt="" width="183" height="323" loading="lazy" aria-hidden="true" />
+          <img class="geo-head-art geo-head-art-right geo-swing" src="img/influencer6.svg" alt="" width="183" height="323" loading="lazy" aria-hidden="true" />
         </div>
         <ol class="geo-flow">
           <li class="geo-step">
