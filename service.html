@@ -179,8 +179,8 @@
       /* ---------- sub-visual（既存 sub-visual.css 相当＋geo-） ---------- */
       .sub-visual {
         background-image: url('img/sub-bg.jpg'), linear-gradient(120deg, #c2185b, var(--primary) 55%, var(--secondary));
-        background-size: cover, cover;
-        background-position: center, center;
+        background-size: cover, cover, cover;
+        background-position: center, center, center;
         background-repeat: no-repeat;
         width: 100%;
         position: relative;
@@ -517,6 +517,84 @@
       }
       .modal-iframe { width: 100%; height: 80vh; border: none; }
 
+      
+      .geo-hero-art {
+        position: absolute; inset: 0; z-index: 1;
+        pointer-events: none;
+      }
+      .geo-hero-art img { position: absolute; display: block; height: auto; }
+      .geo-hero-person1 { width: 210px; left: 3.5%; top: 118px; animation: geo-float 5.5s ease-in-out infinite alternate; }
+      .geo-hero-person2 { width: 188px; right: 3.5%; top: 172px; animation: geo-float 6.5s ease-in-out -2s infinite alternate; }
+      .geo-hero-person3 { width: 132px; left: 8%; bottom: 22px; animation: geo-float 6s ease-in-out -4s infinite alternate; }
+      .geo-hero-bubble-a { width: 78px; right: 15%; top: 100px; opacity: 0.95; }
+      .geo-hero-bubble-b { width: 68px; right: 9%; bottom: 32px; opacity: 0.9; }
+      @keyframes geo-float {
+        from { transform: translateY(-6px); }
+        to { transform: translateY(8px); }
+      }
+
+      /* 冒頭定義：influencer イラスト3点（元のピンク／ピーチのパネル感） */
+      .geo-intro-art {
+        display: flex; justify-content: center; align-items: flex-end;
+        gap: 20px; max-width: 720px; margin: 48px auto 0;
+      }
+      .geo-intro-art figure {
+        flex: 1 1 0; max-width: 212px; height: 226px;
+        border-radius: 24px; overflow: hidden;
+        display: flex; align-items: flex-end; justify-content: center;
+        background: #f8c3ce;
+      }
+      .geo-intro-art figure:nth-child(2) { height: 252px; background: #fbd9b8; }
+      .geo-intro-art figure:nth-child(3) { background: #fbd0d8; }
+      .geo-intro-art img { display: block; height: 208px; width: auto; max-width: 94%; }
+      .geo-intro-art figure:nth-child(2) img { height: 234px; }
+      .geo-intro-art figure:nth-child(3) img { height: 196px; }
+
+      /* セクション見出し脇のイラスト／泡 */
+      .geo-section { position: relative; }
+      .geo-section-head { position: relative; }
+      .geo-head-art {
+        position: absolute; bottom: -6px; height: 152px; width: auto;
+        display: block; pointer-events: none;
+      }
+      .geo-head-art-left { left: calc(50% - 348px); }
+      .geo-head-art-right { right: calc(50% - 348px); }
+      .geo-head-bubble {
+        position: absolute; bottom: 2px; width: 72px; height: auto;
+        display: block; pointer-events: none; opacity: 0.9;
+      }
+      .geo-head-bubble-left { left: calc(50% - 300px); }
+      .geo-head-bubble-right { right: calc(50% - 300px); }
+
+      /* 対応範囲カードのGIFアイコン（高さをそろえる） */
+      .geo-service-art {
+        height: 122px; border-radius: 16px; background: var(--geo-pink-soft);
+        display: flex; align-items: center; justify-content: center; gap: 10px;
+        margin-bottom: 22px; overflow: hidden;
+      }
+      .geo-service-art img { display: block; height: 100px; width: auto; }
+      .geo-service-art.geo-service-art-dual img { height: 88px; }
+
+      /* 候補提示カードの泡 */
+      .geo-checklist-wrap { position: relative; overflow: hidden; }
+      .geo-checklist-bubble {
+        position: absolute; left: 22px; bottom: 16px; width: 62px; height: auto;
+        opacity: 0.75; pointer-events: none;
+      }
+
+      /* CTA：influencer4 と泡 */
+      .geo-cta { position: relative; overflow: hidden; }
+      .geo-cta-inner { position: relative; z-index: 2; }
+      .geo-cta-art { pointer-events: none; }
+      .geo-cta-person {
+        position: absolute; z-index: 1; bottom: 0; height: 322px; width: auto;
+        right: max(20px, calc(50% - 640px)); display: block;
+      }
+      .geo-cta-bubble {
+        position: absolute; z-index: 1; top: 40px; width: 86px; height: auto;
+        left: max(20px, calc(50% - 620px)); display: block; opacity: 0.95;
+      }
+
       /* ---------- responsive ---------- */
       @media screen and (max-width: 1024px) {
         .geo-stats { grid-template-columns: repeat(2, 1fr); }
@@ -575,9 +653,57 @@
         .company-table th { background: none; padding: 0 20px 4px; }
         .company-table td { padding: 0 20px 14px; border-bottom: none; }
       }
+      /* ---------- 画像まわりの responsive ---------- */
+      @media screen and (max-width: 1100px) {
+        .geo-hero-person1 { width: 152px; left: 14px; top: 132px; }
+        .geo-hero-person2 { width: 138px; right: 14px; top: 198px; }
+        .geo-hero-art img.geo-hero-person3, .geo-hero-art img.geo-hero-bubble-b { display: none; }
+        .geo-hero-bubble-a { width: 60px; right: 12%; top: 104px; }
+        .geo-head-art { height: 112px; }
+        .geo-head-art-left { left: calc(50% - 268px); }
+        .geo-head-art-right { right: calc(50% - 268px); }
+        .geo-head-bubble { width: 56px; }
+        .geo-head-bubble-left { left: calc(50% - 238px); }
+        .geo-head-bubble-right { right: calc(50% - 238px); }
+        .geo-cta-person { height: 252px; right: 8px; opacity: 0.92; }
+        .geo-checklist-bubble { display: none; }
+      }
+      @media screen and (max-width: 768px) {
+        .geo-sub-visual { flex-direction: column; }
+        .sub-content-inner__area { padding-bottom: 30px; }
+        .geo-hero-art {
+          position: relative; inset: auto; z-index: 2;
+          display: flex; align-items: center; justify-content: center;
+          gap: 14px; padding: 2px 16px 42px;
+        }
+        .geo-hero-art img { position: static; }
+        .geo-hero-person1 { width: 92px; }
+        .geo-hero-person2 { width: 110px; }
+        .geo-hero-art img.geo-hero-person3 { display: block; width: 92px; }
+        .geo-hero-art img.geo-hero-bubble-a, .geo-hero-art img.geo-hero-bubble-b { display: none; }
+        .geo-intro-art { gap: 10px; margin-top: 40px; }
+        .geo-intro-art figure { height: 168px; border-radius: 18px; }
+        .geo-intro-art figure:nth-child(2) { height: 188px; }
+        .geo-intro-art img { height: 154px; }
+        .geo-intro-art figure:nth-child(2) img { height: 174px; }
+        .geo-intro-art figure:nth-child(3) img { height: 146px; }
+        .geo-head-art { height: 88px; bottom: -2px; }
+        .geo-head-art-left { left: calc(50% - 176px); }
+        .geo-head-art-right { right: calc(50% - 176px); }
+        .geo-head-bubble { display: none; }
+        .geo-service-art { height: 108px; }
+        .geo-service-art img { height: 88px; }
+        .geo-service-art.geo-service-art-dual img { height: 78px; }
+        .geo-cta-art {
+          position: relative; z-index: 2;
+          display: flex; justify-content: center; margin-top: 36px;
+        }
+        .geo-cta-person { position: static; height: 214px; }
+        .geo-cta-bubble { display: none; }
+      }
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
-        * { transition: none !important; }
+        * { transition: none !important; animation: none !important; }
       }
     </style>
     <script type="application/ld+json">
@@ -760,6 +886,14 @@
           </div>
         </div>
       </div>
+      <!-- 既存トップの丸い人物写真と泡 -->
+      <div class="geo-hero-art" aria-hidden="true">
+        <img class="geo-hero-person1" src="img/kv-person1.png" alt="" width="636" height="642" />
+        <img class="geo-hero-person2" src="img/kv-person2.png" alt="" width="558" height="564" />
+        <img class="geo-hero-person3" src="img/kv-person3.png" alt="" width="404" height="408" />
+        <img class="geo-hero-bubble-a" src="img/bubble1.svg" alt="" width="183" height="193" />
+        <img class="geo-hero-bubble-b" src="img/bubble2.svg" alt="" width="190" height="193" />
+      </div>
     </div>
 
     <main class="container">
@@ -782,6 +916,18 @@
           <li class="geo-chip geo-chip-lang">한국어</li>
         </ul>
 
+        <div class="geo-intro-art" aria-hidden="true">
+          <figure>
+            <img src="img/influencer1.svg" alt="" width="160" height="240" loading="lazy" />
+          </figure>
+          <figure>
+            <img src="img/influencer2.svg" alt="" width="132" height="242" loading="lazy" />
+          </figure>
+          <figure>
+            <img src="img/influencer3.svg" alt="" width="302" height="323" loading="lazy" />
+          </figure>
+        </div>
+
         <div class="geo-north-america">
           <span class="geo-na-label">北米向け連携</span>
           <div>
@@ -796,8 +942,10 @@
       <!-- 実績 -->
       <section class="geo-section" aria-labelledby="geo-results-title">
         <div class="geo-section-head">
+          <img class="geo-head-art geo-head-art-left" src="img/influencer5.svg" alt="" width="201" height="309" loading="lazy" aria-hidden="true" />
           <p class="geo-en">RESULTS</p>
           <h2 id="geo-results-title">連携実績</h2>
+          <img class="geo-head-bubble geo-head-bubble-right" src="img/bubble1.svg" alt="" width="183" height="193" loading="lazy" aria-hidden="true" />
         </div>
         <ul class="geo-stats">
           <li class="geo-stat">
@@ -829,6 +977,7 @@
         <div class="geo-section-head">
           <p class="geo-en">FOR YOU</p>
           <h2 id="geo-consult-title">こんな相談に対応しています</h2>
+          <img class="geo-head-bubble geo-head-bubble-right" src="img/bubble2.svg" alt="" width="190" height="193" loading="lazy" aria-hidden="true" />
         </div>
         <ul class="geo-consult-grid">
           <li class="geo-consult-item">
@@ -867,26 +1016,31 @@
         </div>
         <div class="geo-service-grid">
           <article class="geo-service-card">
+            <div class="geo-service-art" aria-hidden="true"><img src="img/cameraman.gif" alt="" width="640" height="640" loading="lazy" /></div>
             <p class="geo-service-num">01</p>
             <h3>キャスティング</h3>
             <p>カテゴリ、視聴者層、直近投稿の再生傾向、スケジュールに合わせてクリエイターを選定し、打診からお見積もり確認まで行います。</p>
           </article>
           <article class="geo-service-card">
+            <div class="geo-service-art" aria-hidden="true"><img src="img/idea.gif" alt="" width="640" height="640" loading="lazy" /></div>
             <p class="geo-service-num">02</p>
             <h3>構成・企画調整</h3>
             <p>訴求ポイントと構成案を確認し、ブランドの要望とクリエイターの個性のバランスを調整します。</p>
           </article>
           <article class="geo-service-card">
+            <div class="geo-service-art" aria-hidden="true"><img src="img/shield.gif" alt="" width="640" height="640" loading="lazy" /></div>
             <p class="geo-service-num">03</p>
             <h3>競合排他・二次利用</h3>
             <p>排他範囲、二次利用、広告利用の条件を事前に整理し、公開後の行き違いを防ぎます。</p>
           </article>
           <article class="geo-service-card">
+            <div class="geo-service-art" aria-hidden="true"><img src="img/film-strip.gif" alt="" width="640" height="640" loading="lazy" /></div>
             <p class="geo-service-num">04</p>
             <h3>広告利用コードの調整</h3>
             <p>TikTok Spark AdsやInstagramパートナーシップ広告など、投稿を広告として使うためのコード取得を調整します。</p>
           </article>
           <article class="geo-service-card">
+            <div class="geo-service-art geo-service-art-dual" aria-hidden="true"><img src="img/signature.gif" alt="" width="640" height="640" loading="lazy" /><img src="img/payment-terminal.gif" alt="" width="640" height="640" loading="lazy" /></div>
             <p class="geo-service-num">05</p>
             <h3>契約・お支払い</h3>
             <p>契約締結からお支払いまで対応し、進行スケジュールと確認事項を事前に明確にします。</p>
@@ -901,6 +1055,7 @@
       <!-- 候補提示で確認すること -->
       <section class="geo-section" aria-labelledby="geo-checklist-title">
         <div class="geo-checklist-wrap">
+          <img class="geo-checklist-bubble" src="img/bubble2.svg" alt="" width="190" height="193" loading="lazy" aria-hidden="true" />
           <div>
             <p class="geo-en">SELECTION</p>
             <h2 id="geo-checklist-title">候補提示で<br />確認すること</h2>
@@ -922,8 +1077,10 @@
       <!-- 進め方 -->
       <section class="geo-section" aria-labelledby="geo-flow-title">
         <div class="geo-section-head">
+          <img class="geo-head-bubble geo-head-bubble-left" src="img/bubble1.svg" alt="" width="183" height="193" loading="lazy" aria-hidden="true" />
           <p class="geo-en">FLOW</p>
           <h2 id="geo-flow-title">進め方</h2>
+          <img class="geo-head-art geo-head-art-right" src="img/influencer6.svg" alt="" width="183" height="323" loading="lazy" aria-hidden="true" />
         </div>
         <ol class="geo-flow">
           <li class="geo-step">
@@ -1039,6 +1196,10 @@
           <a class="geo-btn geo-btn-outline open-modal" href="#">フォームで相談する</a>
         </div>
         <p class="geo-cta-mail"><a href="mailto:info@marucreativegroup.com">info@marucreativegroup.com</a></p>
+      </div>
+      <div class="geo-cta-art" aria-hidden="true">
+        <img class="geo-cta-bubble" src="img/bubble2.svg" alt="" width="190" height="193" loading="lazy" />
+        <img class="geo-cta-person" src="img/influencer4.svg" alt="" width="201" height="323" loading="lazy" />
       </div>
     </section>
 
