@@ -583,10 +583,13 @@
       .modal-iframe { width: 100%; height: 80vh; border: none; }
 
       
-      /* ---------- アニメーションは全部元のまま ----------
+      /* ---------- アニメーション ----------
          top-visual.css: content-inner__bubble1/2/3 の fadeIn + float
          section.css: bubble-img / bubble-img-1 / bubble-img-2 の
-         fadeIn + float、influencer-img の swing */
+         fadeIn + float は元のまま維持する。
+         influencerイラストの常時左右揺れ（swing）は付けない。
+         冒頭3枚は画面に入ったときに一度だけ下からふわっと表示し、
+         ホバー時に少し浮く程度にとどめる（下の geo-intro-art 参照）。 */
       @keyframes fadeIn {
         from { opacity: 0; transform: translateY(20px); }
         to { opacity: 1; transform: translateY(0); }
@@ -596,16 +599,10 @@
         50% { transform: translateY(-20px); }
         100% { transform: translateY(0); }
       }
-      @keyframes swing {
-        0% { transform: rotate(0deg); }
-        25% { transform: rotate(-6deg); }
-        75% { transform: rotate(6deg); }
-        100% { transform: rotate(0deg); }
-      }
-      .influencer-img {
-        animation: swing 3s ease-in-out infinite;
-        transform-origin: top center;
-      }
+      /* 既存CSS側に swing が残っていても influencer イラストは揺らさない */
+      .geo-intro-art img,
+      .geo-head-art,
+      .geo-cta-person { animation: none; }
       .bubble-img {
         width: 120px; height: 120px; object-fit: cover;
         animation: fadeIn 0.3s ease-out forwards, float 5s ease-in-out infinite;
@@ -671,10 +668,35 @@
         border-radius: 24px; overflow: hidden;
         display: flex; align-items: flex-end; justify-content: center;
         background: #f8c3ce;
+        transition: transform 0.35s ease, box-shadow 0.35s ease;
       }
       .geo-intro-art figure:nth-child(2) { height: 252px; background: #fbd9b8; }
       .geo-intro-art figure:nth-child(3) { background: #fbd0d8; }
-      .geo-intro-art img { display: block; height: 208px; width: auto; max-width: 94%; }
+      .geo-intro-art img {
+        display: block; height: 208px; width: auto; max-width: 94%;
+        transition: transform 0.35s ease;
+      }
+      /* スクロールで画面に入ったときに一度だけ、下からふわっと表示。
+         JSが動くときだけ初期状態を隠すので、JSなしでも表示される。 */
+      @keyframes geoIntroRise {
+        from { opacity: 0; transform: translateY(24px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .geo-intro-art.js-reveal:not(.is-visible) figure { opacity: 0; }
+      .geo-intro-art.js-reveal.is-visible figure {
+        animation: geoIntroRise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+      }
+      .geo-intro-art.js-reveal.is-visible figure:nth-child(2) { animation-delay: 0.12s; }
+      .geo-intro-art.js-reveal.is-visible figure:nth-child(3) { animation-delay: 0.24s; }
+      /* 表示アニメーション終了後はホバーの浮きを効かせる */
+      .geo-intro-art.js-reveal.is-visible.is-settled figure { animation: none; }
+      @media (hover: hover) {
+        .geo-intro-art figure:hover {
+          transform: translateY(-4px);
+          box-shadow: 0 14px 28px rgba(249, 84, 110, 0.18);
+        }
+        .geo-intro-art figure:hover img { transform: scale(1.03); }
+      }
       .geo-intro-art figure:nth-child(2) img { height: 234px; }
       .geo-intro-art figure:nth-child(3) img { height: 196px; }
 
@@ -836,6 +858,8 @@
         .content-inner__bubble1 img,
         .content-inner__bubble2 img,
         .content-inner__bubble3 img { opacity: 1; }
+        .geo-intro-art figure { opacity: 1 !important; transform: none !important; }
+        .geo-intro-art img { transform: none !important; }
         .js-policy .footer-policy__head,
         .js-policy .footer-policy__body,
         .js-policy .footer-policy__body::before {
@@ -1013,7 +1037,7 @@
           </div>
           <div class="sub-content-inner__area">
             <p class="geo-hero-eyebrow">SERVICE</p>
-            <h1 class="geo-hero-title">AIチャットアプリやゲームアプリのための、クリエイター連携</h1>
+            <h1 class="geo-hero-title">AIチャットアプリやゲームアプリのクリエイター連携</h1>
             <p class="geo-hero-lead">
               アニメ・VTuber・ASMR・エンタメ系クリエイターとのタイアップを、選定から条件調整、契約・お支払いまで一括でサポートします。
             </p>
@@ -1064,15 +1088,44 @@
 
         <div class="geo-intro-art" aria-hidden="true">
           <figure>
-            <img class="influencer-img" src="img/influencer1.svg" alt="" width="160" height="240" loading="lazy" />
+            <img src="img/influencer1.svg" alt="" width="160" height="240" loading="lazy" />
           </figure>
           <figure>
-            <img class="influencer-img" src="img/influencer2.svg" alt="" width="132" height="242" loading="lazy" />
+            <img src="img/influencer2.svg" alt="" width="132" height="242" loading="lazy" />
           </figure>
           <figure>
-            <img class="influencer-img" src="img/influencer3.svg" alt="" width="302" height="323" loading="lazy" />
+            <img src="img/influencer3.svg" alt="" width="302" height="323" loading="lazy" />
           </figure>
         </div>
+        <script>
+          // 冒頭イラスト3枚：画面に入ったときに一度だけ下からふわっと表示。
+          // 常時揺れる動きは付けない。reduced-motion では即表示する。
+          (function () {
+            var art = document.querySelector('.geo-intro-art');
+            if (!art) return;
+            var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (reduceMotion || !('IntersectionObserver' in window)) {
+              art.classList.add('is-visible', 'is-settled');
+              return;
+            }
+            art.classList.add('js-reveal');
+            var observer = new IntersectionObserver(
+              function (entries) {
+                entries.forEach(function (entry) {
+                  if (entry.isIntersecting) {
+                    art.classList.add('is-visible');
+                    observer.disconnect();
+                    window.setTimeout(function () {
+                      art.classList.add('is-settled');
+                    }, 1100);
+                  }
+                });
+              },
+              { threshold: 0.15 }
+            );
+            observer.observe(art);
+          })();
+        </script>
 
         <div class="geo-north-america">
           <span class="geo-na-label">北米向け連携</span>
@@ -1088,7 +1141,7 @@
       <!-- 実績 -->
       <section class="geo-section" aria-labelledby="geo-results-title">
         <div class="geo-section-head">
-          <img class="geo-head-art geo-head-art-left influencer-img" src="img/influencer5.svg" alt="" width="201" height="309" loading="lazy" aria-hidden="true" />
+          <img class="geo-head-art geo-head-art-left" src="img/influencer5.svg" alt="" width="201" height="309" loading="lazy" aria-hidden="true" />
           <p class="geo-en">RESULTS</p>
           <h2 id="geo-results-title">連携実績</h2>
           <img class="geo-head-bubble bubble-img geo-head-bubble-right" src="img/bubble1.svg" alt="" width="183" height="193" loading="lazy" aria-hidden="true" />
@@ -1226,7 +1279,7 @@
           <img class="geo-head-bubble bubble-img geo-head-bubble-left" src="img/bubble1.svg" alt="" width="183" height="193" loading="lazy" aria-hidden="true" />
           <p class="geo-en">FLOW</p>
           <h2 id="geo-flow-title">進め方</h2>
-          <img class="geo-head-art geo-head-art-right influencer-img" src="img/influencer6.svg" alt="" width="183" height="323" loading="lazy" aria-hidden="true" />
+          <img class="geo-head-art geo-head-art-right" src="img/influencer6.svg" alt="" width="183" height="323" loading="lazy" aria-hidden="true" />
         </div>
         <ol class="geo-flow">
           <li class="geo-step">
@@ -1345,7 +1398,7 @@
       </div>
       <div class="geo-cta-art" aria-hidden="true">
         <img class="geo-cta-bubble bubble-img" src="img/bubble2.svg" alt="" width="190" height="193" loading="lazy" />
-        <img class="geo-cta-person influencer-img" src="img/influencer4.svg" alt="" width="201" height="323" loading="lazy" />
+        <img class="geo-cta-person" src="img/influencer4.svg" alt="" width="201" height="323" loading="lazy" />
       </div>
     </section>
 
