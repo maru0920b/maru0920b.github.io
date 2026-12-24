@@ -852,6 +852,10 @@
         .geo-cta-person { position: static; height: 214px; }
         .geo-cta-bubble { display: none; }
       }
+      /* H1の2行改行をスマホでも維持する（1行目が途中で折り返さないサイズ） */
+      @media screen and (max-width: 768px) {
+        .geo-hero-title { font-size: min(3rem, 4.5vw); white-space: nowrap; }
+      }
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
         * { transition: none !important; animation: none !important; }
@@ -1037,7 +1041,7 @@
           </div>
           <div class="sub-content-inner__area">
             <p class="geo-hero-eyebrow">SERVICE</p>
-            <h1 class="geo-hero-title">AIチャットアプリやゲームアプリのクリエイター連携</h1>
+            <h1 class="geo-hero-title">AIチャットアプリやゲームアプリのための<br>クリエイター連携</h1>
             <p class="geo-hero-lead">
               アニメ・VTuber・ASMR・エンタメ系クリエイターとのタイアップを、選定から条件調整、契約・お支払いまで一括でサポートします。
             </p>
